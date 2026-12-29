@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>吳秉壕｜個人介紹</title>
+  <style>
+    :root { color-scheme: dark; --bg:#080808; --fg:#f3f0e9; --muted:#99958d; --line:#494640; --accent:#d5b98c; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin:0; min-height:100vh; color:var(--fg); background:var(--bg);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height:1.7;
+      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px, calc(100% - 48px)); margin:auto; }
+    header { height:88px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { letter-spacing:.18em; font-size:13px; color:var(--accent); }
+    nav { display:flex; gap:28px; font-size:13px; color:var(--muted); }
+    nav a:hover { color:var(--fg); }
+    .hero { min-height: min(690px, calc(100vh - 88px)); display:grid; align-content:center; padding:90px 0 110px; position:relative; }
+    .eyebrow { color:var(--accent); letter-spacing:.28em; font-size:12px; text-transform:uppercase; }
+    h1 { font-size:clamp(54px, 10vw, 112px); line-height:1.12; letter-spacing:.08em; margin:22px 0; font-weight:500; }
+    .hero-line { width: min(520px, 80%); height:1px; background:var(--line); margin:26px 0; }
+    .intro { color:var(--muted); font-size:clamp(15px, 2vw, 18px); letter-spacing:.08em; }
+    .index { position:absolute; right:0; bottom:70px; color:#5d5952; font:12px monospace; letter-spacing:.2em; }
+    section { padding:92px 0; border-top:1px solid var(--line); }
+    .section-head { display:flex; align-items:baseline; gap:18px; margin-bottom:42px; }
+    .num { color:var(--accent); font:12px monospace; letter-spacing:.12em; }
+    h2 { font-size:27px; font-weight:400; letter-spacing:.16em; margin:0; }
+    .about { max-width:650px; color:#c1bdb5; font-size:17px; }
+    .cards { display:grid; grid-template-columns:repeat(3, 1fr); border:1px solid var(--line); }
+    .card { min-height:190px; padding:28px; position:relative; }
+    .card + .card { border-left:1px solid var(--line); }
+    .card small { color:var(--accent); letter-spacing:.16em; }
+    .card h3 { font-size:23px; font-weight:400; letter-spacing:.12em; margin:26px 0 8px; }
+    .card p { color:var(--muted); font-size:14px; margin:0; }
+    .skill { display:flex; align-items:center; gap:24px; max-width:680px; }
+    .skill-mark { width:72px; height:72px; border:1px solid var(--accent); display:grid; place-items:center; color:var(--accent); font-size:28px; flex:none; }
+    .skill h3 { font-size:22px; font-weight:400; letter-spacing:.12em; margin:0 0 6px; }
+    .skill p { color:var(--muted); margin:0; }
+    footer { padding:28px 0 38px; border-top:1px solid var(--line); color:#77736c; font-size:12px; letter-spacing:.12em; display:flex; justify-content:space-between; }
+    @media (max-width:650px) {
+      .wrap { width:min(100% - 36px, 1100px); }
+      header { height:72px; } nav { gap:14px; font-size:12px; }
+      .hero { min-height:620px; } .index { bottom:42px; }
+      section { padding:68px 0; }
+      .cards { grid-template-columns:1fr; }
+      .card { min-height:150px; }
+      .card + .card { border-left:0; border-top:1px solid var(--line); }
+      footer { gap:12px; flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">WBH / PROFILE</a>
+      <nav aria-label="主選單">
+        <a href="#about">關於我</a>
+        <a href="#interests">興趣</a>
+        <a href="#skill">專長</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top" style="border-top:0">
+        <div class="eyebrow">PERSONAL PROFILE — 2026</div>
+        <h1>吳秉壕</h1>
+        <div class="hero-line"></div>
+        <p class="intro">用音樂感受日常，以電影探索故事，<br>用雙手烘焙出生活的香氣。</p>
+        <div class="index">01 — 03&nbsp;&nbsp; / &nbsp;&nbsp;WELCOME</div>
+      </section>
+
+      <section id="about">
+        <div class="section-head"><span class="num">01</span><h2>關於我</h2></div>
+        <p class="about">你好，我是吳秉壕。喜歡在音樂中找到靈感，也享受電影帶來的不同視角。平時最有成就感的事，就是親手製作麵包，讓簡單的食材變成溫暖的美味。</p>
+      </section>
+
+      <section id="interests">
+        <div class="section-head"><span class="num">02</span><h2>我的興趣</h2></div>
+        <div class="cards">
+          <article class="card"><small>INTEREST / 01</small><h3>聽歌</h3><p>讓旋律陪伴生活，享受每一種節奏。</p></article>
+          <article class="card"><small>INTEREST / 02</small><h3>看電影</h3><p>走進不同故事，感受角色與世界。</p></article>
+          <article class="card"><small>INTEREST / 03</small><h3>探索日常</h3><p>從生活細節裡發現新的靈感。</p></article>
+        </div>
+      </section>
+
+      <section id="skill">
+        <div class="section-head"><span class="num">03</span><h2>我的專長</h2></div>
+        <div class="skill">
+          <div class="skill-mark" aria-hidden="true">✳</div>
+          <div><h3>製作麵包</h3><p>揉麵、發酵、烘烤，享受一步步完成作品的過程。</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 吳秉壕</span><span>DESIGNED WITH SIMPLE LINES.</span></footer>
+  </div>
+</body>
+</html>
